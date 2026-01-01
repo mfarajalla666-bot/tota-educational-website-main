@@ -1,0 +1,582 @@
+*{
+    box-sizing: border-box;
+}
+@font-face{
+    font-family: 'Cairo-reg';
+    src: url(../Fonts/Cairo-SemiBold.ttf);
+}
+body{
+    margin: 0;
+    direction: rtl;
+    text-align: right;
+    font-family: 'Cairo-reg';
+    
+}
+ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+a{
+    text-decoration: none;
+}
+.container{
+    width: 90%;
+    margin: 0 auto;
+}
+/*start header style */
+header{
+    display: flex;
+    background-color: #9C29B2;
+    align-items: center;
+    padding: 0 50px;
+    justify-content: space-between;
+    position: relative;
+}
+
+header .logo{
+    align-items: center;
+
+}
+header .logo img{
+    margin-bottom: 0;
+}
+header .logo p{
+    color: #FDF5D8;
+    margin-right: 50px;
+    font-weight: bold;
+    margin-top: -15px;
+    
+}
+header nav .search-box {
+    width: 935px;
+    height: 46px;
+    background: white;
+    display: flex;
+    align-items: center;
+    border-radius: 5px;
+    overflow: hidden;
+    margin-left: 150px;
+    margin-bottom: 22px;
+
+}
+header nav .search-box input {
+    border: none;
+    outline: none;
+    padding: 0 15px;
+    font-size: 15px;
+    direction: rtl; 
+    color: 737373;
+}
+
+header nav .search-box button {
+    width: 50px;
+    height: 100%;
+    background: #FFC909; 
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 20px;
+}
+
+header nav .search-box button i {
+    color: #710A85;
+    font-size: 18px;
+}
+header nav ul{
+    display: flex;
+    color: #fff;
+    justify-content: space-between;
+    margin-right: 30px;
+}
+header nav ul .header-lesson{
+    background: #9C29B2;
+    color: #000;
+    display: none;
+    border-radius: 5px;
+    z-index: 5;
+    /* transition: all 0.3s ease; */
+
+}
+header nav ul .header-lesson.display{
+    display: block;
+}
+header nav ul .header-lesson a{
+    display: block;
+    color: #fff;
+    
+}
+header nav ul li a{
+   color: #fff;
+   transition: all 0.3s ease;
+   font-size: 15px;
+}
+header nav ul li a:hover{
+   color: #fff;
+   color: #FFC909;
+}
+header nav ul #sign{
+    background: #FFC909;
+    color: #710A85;
+    padding: 5px 15px;
+    border-radius: 7px;
+    font-size: 14px;
+}
+header nav ul li i{
+    cursor: pointer;
+}
+header nav ul #sign:hover{
+    background:rgba(255, 201, 9, 0.8) ;
+}
+header > img{
+    left: 0;
+    top:140px;
+    max-width: 100%;
+    position: absolute;
+}
+/*end header style */
+
+/*start main style */
+main .hero{
+    background: #FFC909;
+    padding: 230px 100px ;
+    text-align: center;
+    /* position: relative; */
+}
+/* main .hero img{
+    position: absolute;
+    top: -20px;
+    left: 0;
+    max-width: 100%;
+} */
+main .hero h2{
+    color: #710A85;
+    margin: 0 auto 30px;
+    font-size:45px  ;
+    text-shadow: 3px 3px 3px #fff;
+}
+main .hero a{
+    background: #710A85;
+    color: #fff;
+    padding: 5px 17px;
+    border: 3px solid #9C29B2;
+    border-radius: 10px;
+    font-size: 14px;
+}
+main .sections {
+    margin-top: 100px;
+    margin-bottom: 50px;
+}
+main .sections .container .text{
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 60px;
+}
+main .sections .container h2{
+    color: #710A85;
+    font-size: 36px;
+}
+main .sections .container .text > p{
+    color: #9C29B2;
+    font-size: 20px;
+    
+}
+main .sections .boxes{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 100px;
+}
+main .sections .boxes .box{
+    width: 23%;
+    text-align: center;
+    background: #F3E9F5;
+    border: 1px solid #710A85;
+    border-radius: 10px;
+    overflow: hidden;
+    padding-bottom: 13px;
+}
+
+main .sections .boxes .box img{
+    max-width: 100%;
+    margin-top: -70px;
+    margin: -70px auto 0;
+}
+main .sections .boxes .box img.o{
+    margin-right: -10px;
+}
+main .sections .boxes .box img.t{
+    margin-right: -15px;
+}
+main .sections .boxes .box img.th{
+    margin-right: -15px;
+    
+}
+main .sections .boxes .box img.f{
+    margin-left: -15px;
+}
+main .sections .boxes .box .text{
+    margin-top: -90px; 
+    margin-bottom: 10px ;
+}
+main .sections .boxes .box h4{
+    font-size: 22px;
+    color: #710A85;
+    font-weight: bold;
+    
+}
+main .sections .boxes .box .text p{
+    font-size: 14px;
+    /* font-weight: bold; */
+    margin: 0;
+    margin-top: -15px;
+    padding: 0 15px 0;
+}
+main .sections .boxes img {
+    overflow: hidden;
+}
+main .sections .boxes #game{
+    background: #550964;
+    
+}
+main .sections .boxes #game .text{
+    color: #fff; 
+}
+main .sections .boxes #game .text h4{
+    color: #fff; 
+}
+main .sections .boxes #game .text p{
+    color: #fff;
+}
+
+main .about-us {
+   position: relative;
+}
+main .about-us .who{
+    
+}
+main .about-us .cloud-one{
+    position: absolute;
+    top: -55px;
+    left: 0;
+    
+}
+main .about-us .cloud-two{
+    position: absolute;
+    bottom:-40px;
+    left: 0;
+}
+main .about-us .info{
+    position: absolute;
+    top: 120px;
+    color: #fff;
+    padding: 15px;
+    margin-left: 700px;
+}
+main .about-us .info h3{
+    font-size: 40px;
+    margin-top: -10px;
+}
+/* main .about-us .info p{
+    /* font-size: 20px; */
+    
+main .about-us img{
+    max-width: 100%;
+}
+main .lessons{
+    margin-top: 100px;
+    background: linear-gradient(180deg, #fff, #FFF0E5);
+    padding-bottom: 50px;
+}
+main .lessons .container {
+    text-align: center;
+
+}
+main .lessons .container  > p{
+    color: #9C29B2;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+main .lessons .container  > h4{
+    color: #2E0336;
+    font-size: 32px;
+    margin: 0;
+    margin-bottom: 40px;
+}
+main .lessons .container .cards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+main .lessons .container .card{
+    width: 23%;
+    border: 3px solid #FFC909;
+    background: #710A85;
+    padding: 7px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+main .lessons .container .card .text-a{
+    text-align: right;
+    padding: 2px;
+    font-size: 15px;
+}
+main .lessons .container .card .text-e{
+    text-align: left;
+    
+}
+main .lessons .container .card .a{
+    text-align: right;
+    font-size: 15px;
+}
+main .lessons .container .card p{
+    color: #fff;
+}
+main .lessons .container .card img{
+    width: 100%;
+    border-radius: 7px;
+}
+main .lessons .container .card .info{
+    display: flex;
+    justify-content: space-between;
+    padding:0 10px 0;
+}
+
+main .lessons .container .card .info .clas{
+    color: #FFC909;
+}
+main .lessons .container .card .info .classification p{
+    font-size: 15px;
+}
+main .lessons .container .card a{
+    padding: 5px 20px ;
+    background-color: #FEC808;
+    color: #710A85;
+    display: inline-block;
+    width: 100%;
+    /* font-weight: bold; */
+    transition: all 0.3s ease;
+    font-size: 15px;
+}
+main .lessons .container .card a:hover{
+    background-color: rgba(254, 200, 8,0.8); 
+}
+main .parent-section{
+    margin-top: 150px;
+    background: linear-gradient(180deg, #fff, #E8CDED);
+    position: relative;
+    padding-bottom: 100px;
+}
+main .parent-section .container .info{
+    text-align: center;
+}
+main .parent-section .container >p{
+    text-align: center;
+}
+main .parent-section .container .button{
+    display: flex;
+    justify-content: center;
+
+    
+    
+}
+main .parent-section .container .button a{
+    background: #fff;
+    padding: 7px 15px;
+    border-radius: 10px;
+    /* font-weight: bold; */
+    font-size: 14px;
+    color: #550964;
+}
+main .parent-section .container .box{
+    display: flex ;
+    justify-content: space-evenly;
+    margin-top: 70px;
+    margin-bottom: 70px;
+}
+main .parent-section .container .info h3{
+    color: #2E0336;
+    font-size: 30px;
+    font-weight: 200;
+}
+main .parent-section .container .info p{
+    color: #2E0336;
+    font-size: 18px;
+}
+main .parent-section .container .discover{
+    padding: 20px 40px 30px;
+    background: #fff;
+    width: 42%;
+    text-align: center;
+    border-radius: 20px;
+
+}
+main .parent-section .container .discover h6{
+    color: #710A85;
+    font-size: 24px;
+    margin: 0;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+main .parent-section .container .discover p{
+    color: #454444;
+    margin-bottom: 25px;
+    font-size: 16px;
+    padding: 0px 55px;
+}
+main .parent-section .container .discover a{
+    color: #710A85;
+    margin-bottom: 25px;
+    font-size: 16px;
+}
+
+main .parent-section .container > p:first-child{
+    color: #2E0336;
+}
+main .parent-section .container > p{
+    font-weight: 700;
+    font-size: 18px;
+}
+main .parent-section .book{
+    position: absolute;
+    top: -230px;
+    left: 1000px;
+    transform: rotate(5.93deg);
+}
+main .parent-section  .zaytoona{
+    position: absolute;
+    top: -120px;
+    left:  0px;
+}
+main .common-questions{
+    background: url('../Images/qustions.jpg');
+    height: 750px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-bottom:50px ;
+    margin-top: 70px;
+}
+main .common-questions .container{
+    padding: 70px;
+    margin: 0 auto;
+    color: #fff;
+    
+}
+main .common-questions .container .content{
+    padding-right: 100px;
+}
+
+
+main .common-questions .container .content h2{
+    font-size: 36px;
+    padding-right: 250px;
+    margin-bottom: 50px;
+}
+main .common-questions .container p{
+    font-size: 20px;
+}
+
+main .common-questions .container .qus{
+    display: flex;
+    justify-content: space-between;
+    align-items: center
+}
+main .common-questions .container .qus img{
+    width: 35px;
+    height: 37px;
+    margin-left: 15%;
+    cursor: pointer;
+}
+main .common-questions .container p.answer{
+    font-size: 18px;
+    display: none;
+    transition: all 0.3s ease;
+}
+main .common-questions .container p.answer.show{
+    display: block;
+}
+/* main .chat-with-us{
+    margin-bottom: 40px;
+    margin-top: 100px;
+}
+main .chat-with-us .container{
+    background: #FFE7C0;
+}
+main .chat-with-us .container h2{
+    color: #550964;
+}
+main .chat-with-us .container p{
+    color: #F39C12;
+}
+main .chat-with-us .container input{
+    background: #F1F1F1;
+    border: 0;
+    color: #B9B9B9;
+}
+main .chat-with-us .container #sub{
+    background: #F39C12;
+    color: #fff;
+} */
+/*end main style */
+
+/*start footer style */
+footer{
+    background: #171717;
+    color: #fff; 
+    padding-bottom: 10px;
+}
+footer a{
+    color: #fff;
+}
+footer img{
+    margin-right: 0;
+}
+footer .container .content{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #737373;
+    padding-bottom: 20px;
+    margin-right: 20px;
+    margin-top: 0;
+}
+footer .container .content div{
+    width: 30%;
+}
+
+footer div p{
+    color: #737373;
+    font-size: 15px;
+}
+footer p{
+    margin: 0;
+    color: #737373;
+}
+footer div ul li{
+    margin-bottom: 5px;
+}
+footer div ul li a{
+    color: #737373;
+    font-size: 15px;
+}
+footer div #foteer-sign{
+    background: #F39C12;
+    padding: 5px 120px;
+    display: inline-block;
+    margin-top: 10px;
+}
+footer hr{
+    color: #737373;
+}
+footer .container > p{
+    margin: 0;
+    color: #737373;
+    text-align: center;
+    font-size: 14px;
+}
+footer .container h4{
+    margin-bottom: 5px;
+}
+/*end footer style */
+

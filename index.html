@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة توتة التعليمية</title>
+    <link rel="stylesheet" href="Css/all.min.css">
+    <link rel="stylesheet" href="Css/index.css">
+    <link rel="icon" href="Images/شعار توتة.png">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="Images/شعار توتة.png" alt="">
+            <p>توتة</p>
+        </div>
+        <nav>
+<div class="search-box">
+  <button id="searchBtn" type="button">
+    <i class="fas fa-search"></i>
+  </button>
+  <input id="searchInput" type="text" placeholder="عن شو بتدور؟" autocomplete="off">
+</div>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li ><a href="#" class="lessonsec">الدروس</a><i class="fa-solid fa-caret-down"></i>
+                 <ul class="header-lesson">
+                    <li><a href="lessonArabic.html">دروس اللغة العربية</a></li>
+                    <li><a href="lessonEnglish.html">دروس اللغة الانجليزية</a></li>
+                </ul></li>
+               
+                <li><a href="activity.html">الألعاب</a></li>
+                <li><a href="dashboard.html">زاوية الموجه</a></li>
+                <li><a href="shatBoot.html">زاوية الأمان</a></li>
+                <li><a href="7adouta.html">حدوتة</a></li>
+                <li><a href="#">تواصل معنا</a></li>
+<a href="/tota-educational-website-main/loginPage.html" id="sign">سجل الآن</a>
+            </ul>
+        </nav>
+        <img src="Images/Group 1.png" alt="">
+    </header>
+
+    <main>
+        <section class="hero">
+            <!-- <img src="Images/Group 1.png" alt=""> -->
+            <h2>أهلاً يا بطل <br> جاهز لمغامرة اليوم؟</h2>
+<a href="#" id="startLearningBtn">ابدأ التعلم</a>
+        </section>
+        <section class="sections">
+            <div class="container">
+                <div class="text">
+                    <h2>برامجنا التعليمية التفاعلية والممتعة</h2>
+                    <p>في توتة، التعلّم مش كتاب وورقة…<br>
+                        هو رحلة ممتعة بتعيشيها جوّا أفكار، ألعاب، واكتشاف العالم خطوة بخطوة. <br>
+                        اختار المكان اللي بتحب تبدأ منه
+                    </p>
+                </div>
+                <div class="boxes">
+                    <div class="box">
+                        <a href="lessonArabic.html">
+                            <img src="Images/arabicCourseIcon.png" alt="" class="o">
+                            <div class="text">
+                                <h4>اللغة العربية</h4>
+                                <p>دروس تأسيسية ومتوسطة بتخلي تعلُم الحروف والقراءة ممتع وسهل. <br> نقرأ القصص سوا،
+                                    ونلعب بالكلمات والأصوات.</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="box">
+                        <a href="lessonEnglish.html">
+                            <img src="Images/engishCourseIcon.png" alt="" class="t">
+                            <div class="text">
+                                <h4>اللغة الإنجليزية</h4>
+                                <p>نبدأ من الأساس، بكلمات وصور وتمارين تفاعلية. <br>
+                                    نتعلم بطريقة قريبة من الحياة اليومية، خطوة بخطوة.</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="box" id="game">
+                        <a href="activity.html">
+                            <img src="Images/gamesIcon.png" alt="" class="th">
+                            <div class="text">
+                                <h4>الألعاب التعليمية</h4>
+                                <p>ألعاب ذكية بتساعدك تتعلَم من غير ما تحس! <br> كل لعبة بتعلِم فكرة جديدة بطريقة ممتعة
+                                    ومليانة ألوان.
+                                </p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="box">
+                        <a href="shatBoot.html">
+                            <img src="Images/chatbotIcon.png" alt="" class="f">
+                            <div class="text">
+                                <h4>احكيلي يا توتة</h4>
+                                <p>مساحة آمنة تهتم بنفسك قبل دروسك فيها قصص قصيرة، تمارين استرخاء، ودردشة مع "صديق توتة"
+                                    -- الشات بوت صديقك اللي بسمعك وبيحاورك.</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="about-us" id="about-us">
+            <img src="Images/cloud.png" alt="" class="cloud-one">
+            <img src="Images/whous.jpg" alt="" class="who">
+            <div class="container">
+                <div class="info">
+                    <p>من نحن</p>
+                    <h3>توتة توتة ...لِسًه بتبدأ الحدوتة!</h3>
+                    <p>في عالم اهتزت فيه البيوت والقلوب، بنينا مساحة آمنة يعود فيها الأطفال إلى الضحك، واللعب، والتعلُم.
+                        <br> هنا نروي الحكاية من جديد --لا كضحية، بل كأبطال صغار يبدؤوون من أول السطر. <br> في منصة توتة
+                        التعليمية، نؤمن أن كل طفل يمتلك صوتاً، فكرة، وموهبة تستحق أن تُكتشف. <br> نلعب، نلون، نكتب،
+                        نحلم... ونبدأ رحلة تعلُم لا تشبه المدرسة، بل تشبههم هم. <br><br> لأن الحكاية الحقيقية ما
+                        خلصِت... <br> لسَه بتبدأ.
+                    </p>
+
+                </div>
+            </div>
+            <img src="Images/cloud.png" alt="" class="cloud-two">
+        </section>
+        <section class="lessons">
+            <div class="container">
+                <img src="Images/bookIcon.png" alt="">
+                <p>جاهز لمغامرة جديدة؟</p>
+                <h4>اكتشف دروس اليوم!</h4>
+                <div class="cards">
+                    <div class="card">
+                        <img src="images/lesson2.jpg" alt="">
+                        <div class="text-a">
+                            <p>درس: حرف اللام</p>
+                            <p>تحدي ممتع لتعلم اللغة العربية.</p>
+                        </div>
+                        <div class="info">
+                            <div class="classification">
+                                <p class="clas">المستوى:</p>
+                                <p>الأول</p>
+                            </div>
+                            <div class="classification">
+                                <p class="clas">العمر: </p>
+                                <p>سنوات 6-7</p>
+                            </div>
+                            <div class="classification">
+                                <p class="clas">المدة: </p>
+                                <p>5 دقائق</p>
+                            </div>
+                        </div>
+<a class="lessonStart" href="lessonArabic.html?video=arabic">ابدأ الدرس</a>
+
+                    </div>
+                    <div class="card">
+                        <img src="images/lesson2.jpg" alt="">
+                        <div class="text-a">
+                            <p>درس: حرف اللام</p>
+                            <p>تحدي ممتع لتعلم اللغة العربية.</p>
+                        </div>
+                        <div class="info">
+                            <div class="classification">
+                                <p class="clas">المستوى:</p>
+                                <p>الأول</p>
+                            </div>
+                            <div class="classification">
+                                <p class="clas">العمر: </p>
+                                <p>سنوات 6-7</p>
+                            </div>
+                            <div class="classification">
+                                <p class="clas">المدة: </p>
+                                <p>5 دقائق</p>
+                            </div>
+                        </div>
+<a class="lessonStart" href="lessonArabic.html?video=arabic">ابدأ الدرس</a>
+                    </div>
+                    <div class="card">
+                        <img src="images/lesson2.jpg" alt="">
+                        <div class="text-a">
+                            <p>درس: حرف اللام</p>
+                            <p>تحدي ممتع لتعلم اللغة العربية.</p>
+                        </div>
+                        <div class="info">
+                            <div class="classification">
+                                <p class="clas">المستوى:</p>
+                                <p>الأول</p>
+                            </div>
+                            <div class="classification">
+                                <p class="clas">العمر: </p>
+                                <p>سنوات 6-7</p>
+                            </div>
+                            <div class="classification">
+                                <p class="clas">المدة: </p>
+                                <p>5 دقائق</p>
+                            </div>
+                        </div>
+<a class="lessonStart" href="lessonArabic.html?video=arabic">ابدأ الدرس</a>
+                    </div>
+                    <div class="card">
+                        <img src="images/lesson2.jpg" alt="">
+                        <div class="text-a">
+                            <p>درس: حرف اللام</p>
+                            <p>تحدي ممتع لتعلم اللغة العربية.</p>
+                        </div>
+                        <div class="info">
+                            <div class="classification">
+                                <p class="clas">المستوى:</p>
+                                <p>الأول</p>
+                            </div>
+                            <div class="classification">
+                                <p class="clas">العمر: </p>
+                                <p>سنوات 6-7</p>
+                            </div>
+                            <div class="classification">
+                                <p class="clas">المدة: </p>
+                                <p>5 دقائق</p>
+                            </div>
+                        </div>
+<a class="lessonStart" href="lessonArabic.html?video=arabic">ابدأ الدرس</a>
+                    </div>
+                    <div class="card">
+                        <img src="images/lesson2.jpg" alt="">
+                        <div class="text-e">
+                            <p>Lesson: Little Heroes</p>
+                        </div>
+                        <p class="a">تحدي ممتع لتعلم الأشياء باللغة الانجليزية</p>
+                        <div class="info">
+                            <div class="classification">
+                                <p class="clas">المستوى:</p>
+                                <p>الأول</p>
+                            </div>
+                            <div class="classification">
+                                <p class="clas">العمر: </p>
+                                <p>سنوات 6-7</p>
+                            </div>
+                            <div class="classification">
+                                <p class="clas">المدة: </p>
+                                <p>5 دقائق</p>
+                            </div>
+                        </div>
+<a class="lessonStart" href="lessonArabic.html?video=arabic">ابدأ الدرس</a>
+                    </div>
+                    <div class="card">
+                        <img src="images/lesson2.jpg" alt="">
+                        <div class="text-e">
+                            <p>Lesson: Little Heroes</p>
+                        </div>
+                        <p class="a">تحدي ممتع لتعلم الأشياء باللغة الانجليزية</p>
+                        <div class="info">
+                            <div class="classification">
+                                <p class="clas">المستوى:
+                                </p>
+
+                                <p>الأول</p>
+                            </div>
+                            <div class="classification">
+                                <p class="clas">العمر: </p>
+                                <p>سنوات 6-7</p>
+                            </div>
+                            <div class="classification">
+                                <p class="clas">المدة: </p>
+                                <p>5 دقائق</p>
+                            </div>
+                        </div>
+<a class="lessonStart" href="lessonArabic.html?video=arabic">ابدأ الدرس</a>
+                    </div>
+                    <div class="card">
+                        <img src="images/lesson2.jpg" alt="">
+                        <div class="text-e">
+                            <p>Lesson: Little Heroes</p>
+                        </div>
+                        <p class="a">تحدي ممتع لتعلم الأشياء باللغة الانجليزية</p>
+                        <div class="info">
+                            <div class="classification">
+                                <p class="clas">المستوى:
+                                </p>
+
+                                <p>الأول</p>
+                            </div>
+                            <div class="classification">
+                                <p class="clas">العمر: </p>
+                                <p>سنوات 6-7</p>
+                            </div>
+                            <div class="classification">
+                                <p class="clas">المدة: </p>
+                                <p>5 دقائق</p>
+                            </div>
+                        </div>
+<a class="lessonStart" href="lessonArabic.html?video=arabic">ابدأ الدرس</a>
+                    </div>
+                    <div class="card">
+                        <img src="images/lesson2.jpg" alt="">
+                        <div class="text-e">
+                            <p>Lesson: Little Heroes</p>
+                        </div>
+                        <p class="a">تحدي ممتع لتعلم الأشياء باللغة الانجليزية</p>
+                        <div class="info">
+                            <div class="classification">
+                                <p class="clas">المستوى:
+                                </p>
+
+                                <p>الأول</p>
+                            </div>
+                            <div class="classification">
+                                <p class="clas">العمر: </p>
+                                <p>سنوات 6-7</p>
+                            </div>
+                            <div class="classification">
+                                <p class="clas">المدة: </p>
+                                <p>5 دقائق</p>
+                            </div>
+                        </div>
+<a class="lessonStart" href="lessonArabic.html?video=arabic">ابدأ الدرس</a>
+                    </div>
+                </div>
+        </section>
+        <section class="parent-section">
+            <img src="Images/book.png" alt="" class="book">
+            <img src="Images/zaytoona.png" alt="" class="zaytoona">
+            <div class="container">
+                <div class="info">
+                    <h3>في توتة، نهتم بكم كأهالٍ وموجهين <br> بقدر اهتمامنا بالأطفال. </h3>
+                    <p>هذا الركن فهم لدعم احتياجاتكم ومعلومات تساعدكم على دعم الطفل بطريقة آمنة ومناسبة تساعده لتحدي
+                        نفسه
+                        واكتشاف العالم من حوله. </p>
+                </div>
+                <div class="box">
+                    <div class="discover">
+                        <h6>ركن الموجه</h6>
+                        <p>"نشارككم نصائح تعليمية مبسطة تساعد الطفل على التعلم بطريقة ممتعة وآمنة. <br>تابعوا تقدم
+                            أطفالكم خطوة بخطوة مع تقارير مرئية سهلة الفهم "</p>
+                        <a href="parent.html">استكشف </a>
+                    </div>
+
+                    <div class="discover">
+                        <h6>ركن حدوتة</h6>
+                        <p>" مجموعة قصص تربوية وقيمية تساعد الأطفال على فهم العالم حولهم. <br>
+                            قصص قصيرة، استكشف مواضيع قيمية، وأنشطة تعليمية ممتعة."</p>
+                        <a href="7adouta.html">استكشف </a>
+
+                    </div>
+                </div>
+                <p>انضموا إلى مجتمع توتة، تواصلوا مع الخبراء وشاركوا أفكاركم وتجاربكم لدعم الأطفال بطريقة أفضل.</p>
+                <div class="button">
+<a href="/tota-educational-website-main/loginPage.html" id="sign">سجل الآن</a>
+                </div>
+            </div>
+        </section>
+        <section class="common-questions">
+            <!-- <img src="Images/qustions.jpg" alt=""> -->
+            <div class="container">
+                <div class="content">
+                    <h2>الأسئلة الشائعة</h2>
+                    <div class="box one">
+                        <div class="qus">
+                            <p>هل الدروس مناسبة لجميع الأعمار؟</p>
+                            <img src="Images/Plus circle.png">
+                        </div>
+                        <p class="answer">
+                            نعم، تم تصميم الدروس لتناسب الأطفال من أعمار مختلفة، حيث نقسّم المحتوى إلى مستويات (تمهيدي –
+                            أساسي – متوسط) مع مراعاة الفروق الفردية في الفهم والقدرات، وبأسلوب مبسّط وجذّاب.
+                        </p>
+                    </div>
+
+                
+                <div class="box">
+                    <div class="qus">
+                        <p>هل الألعاب آمنة للأطفال؟</p>
+                        <img src="Images/Plus circle.png">
+                    </div>
+                    <p class="answer">بالتأكيد. جميع الألعاب التعليمية آمنة وخالية من أي محتوى غير مناسب، ولا تتضمن
+                        إعلانات مزعجة. كما نحرص على بيئة رقمية آمنة تحترم خصوصية الطفل وتدعم التعلّم المرح.
+                    </p>
+                </div>
+
+
+                <div class="box">
+                    <div class="qus">
+                        <p class="qus">كيف أتابع تقدم طفلي؟</p>
+                        <img src="Images/Plus circle.png">
+                    </div>
+
+
+
+                    <p class="answer">يمكنك متابعة تقدّم طفلك من خلال لوحة متابعة مخصّصة تعرض إنجازاته، الدروس التي
+                        أكملها، مستوى التقدّم، والتقارير البسيطة التي توضّح نقاط القوة والجوانب التي تحتاج دعمًا.
+                    </p>
+
+                </div>
+
+                <div class="box">
+
+                    <div class="qus">
+                        <p>ما هو ركن احكيلي يا توتة؟</p>
+
+                        <img src="Images/Plus circle.png">
+                    </div>
+
+
+                    <p class="answer">هو ركن تفاعلي ممتع يتيح للطفل طرح أسئلته والحصول على إجابات مبسّطة، بالإضافة إلى
+                        قصص تعليمية وتربوية تشجّع على الفضول وحب التعلّم بأسلوب قريب من الأطفال.</p>
+                </div>
+
+               <div class="box">
+                <div class="qus">
+                     <p>كيف يمكنني الاستفادة من المقالات والتقارير؟</p>
+                 <img src="Images/Plus circle.png">
+                </div>
+                
+                    
+                    <p class="answer">توفّر المقالات والتقارير محتوى إرشاديًا للآباء والمعلّمين حول طرق دعم الأطفال
+                        تعليميًا ونفسيًا، مع نصائح عملية وأنشطة مقترحة لتعزيز التعلّم في البيت.</p>
+                
+               </div>
+
+             <div class="box">
+                  <div class="qus">
+                     <p>ماذا أفعل إذا واجهت مشكلة في الموقع؟</p>
+                   <img src="Images/Plus circle.png">
+                  </div>
+
+                
+                    
+                    <p class="answer">في حال واجهت أي مشكلة تقنية أو استفسار، يمكنك التواصل معنا عبر صفحة «تواصل معنا»
+                        أو إرسال رسالة مباشرة، وسنقوم بالرد عليك ومساعدتك في أقرب وقت ممكن.</p>
+                </div>
+             </div>
+                 </div>
+                    </div>
+
+        </section>
+
+    </main>
+    <footer>
+        <div class="container">
+            <img src="Images/شعار توتة.png" alt="">
+            <div class="content">
+                <div>
+
+                    <h4>توتة توتة</h4>
+                    <p>
+                        توتة موقع تعليمي للأطفال يجمع بين المتعة، اللعب،
+                        واستخدام البديهة النفسية مع محتوى داعم للعائلة
+                        والمعلمين.</p>
+                </div>
+                <div>
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li> <a href="lessonArabic.html">الدروس حسب المستويات</a></li>
+                        <li> <a href="7adouta.html">القصص</a></li>
+                        <li> <a href="activity.html">الألعاب</a></li>
+                        <li> <a href="parent.html">الأهالي</a></li>
+                        <li> <a href="#about-us">من نحن</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>سجل الآن!</h4>
+                    <p>تابعوا جديدنا من قصص، دروس، وأركان تعليمية!</p>
+<a href="/tota-educational-website-main/loginPage.html" id="sign">سجل الآن</a>
+                </div>
+            </div>
+            <p>يقدم هذا الموقع ضمن مشروع تخرج بكالوريوس نظم المعلومات الحاسوبية</p>
+        </div>
+    </footer>
+    <style>
+  .search-dropdown {
+    position: absolute;
+    z-index: 9999;
+    width: 420px;
+    max-width: 92vw;
+    background: #fff;
+    border: 1px solid #e9e9e9;
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(0,0,0,.12);
+    overflow: hidden;
+    display: none;
+  }
+  .search-dropdown .head{
+    padding:10px 12px;
+    font-size: 13px;
+    opacity: .75;
+    border-bottom: 1px solid #f0f0f0;
+  }
+  .search-dropdown .item{
+    padding:10px 12px;
+    cursor: pointer;
+    display:flex;
+    gap:10px;
+    align-items:center;
+    border-bottom: 1px solid #f6f6f6;
+  }
+  .search-dropdown .item:hover{ background:#f8f8f8; }
+  .search-dropdown .title{ font-weight:700; font-size:14px; }
+  .search-dropdown .meta{ font-size:12px; opacity:.7; }
+  .search-dropdown .badge{
+    font-size:11px;
+    padding:2px 8px;
+    border-radius:999px;
+    background:#f2f2f2;
+    white-space:nowrap;
+  }
+  .search-dropdown .empty{
+    padding:12px;
+    opacity:.7;
+    font-size:14px;
+  }
+</style>
+
+<div id="searchDropdown" class="search-dropdown">
+  <div class="head" id="searchHead">اكتب للبحث…</div>
+  <div id="searchItems"></div>
+</div>
+<script>
+(async function(){
+  const input = document.getElementById('searchInput');
+  const btn = document.getElementById('searchBtn');
+  const dd = document.getElementById('searchDropdown');
+  const itemsBox = document.getElementById('searchItems');
+  const head = document.getElementById('searchHead');
+
+  if (!input || !btn || !dd || !itemsBox || !head) return;
+
+  // --- تحميل فهرس صفحات الموقع ---
+  let siteIndex = [];
+  try {
+    const r = await fetch('search_index.json', { cache: 'no-store' });
+    siteIndex = await r.json();
+  } catch (e) {
+    console.warn("search_index.json not loaded", e);
+  }
+
+  // --- تحميل الدروس من الباك اند (عربي + إنجليزي) ---
+  let arabicLessons = [];
+  let englishLessons = [];
+  async function loadLessonsOnce(){
+    if (arabicLessons.length || englishLessons.length) return;
+    try {
+      arabicLessons = await (await fetch('/tota-educational-website-main/backend/public/arabic_lessons.php', { cache:'no-store' })).json();
+    } catch(e){}
+    try {
+      englishLessons = await (await fetch('/tota-educational-website-main/backend/public/english_lessons.php', { cache:'no-store' })).json();
+    } catch(e){}
+  }
+
+  function normalize(s){
+    return (s||'').toString().trim().toLowerCase();
+  }
+
+  function positionDropdown(){
+    const rect = input.getBoundingClientRect();
+    const top = rect.bottom + window.scrollY + 8;
+    const left = rect.left + window.scrollX;
+    dd.style.top = top + 'px';
+    dd.style.left = left + 'px';
+  }
+
+  function hide(){
+    dd.style.display = 'none';
+  }
+
+  function show(){
+    positionDropdown();
+    dd.style.display = 'block';
+  }
+
+  function render(results, q){
+    itemsBox.innerHTML = '';
+    head.textContent = q ? `نتائج البحث عن: ${q}` : 'اكتب للبحث…';
+
+    if (!q) { hide(); return; }
+
+    if (results.length === 0) {
+      itemsBox.innerHTML = `<div class="empty">لا توجد نتائج.</div>`;
+      show();
+      return;
+    }
+
+    results.slice(0, 10).forEach(r => {
+      const div = document.createElement('div');
+      div.className = 'item';
+      div.innerHTML = `
+        <div style="flex:1">
+          <div class="title">${r.title}</div>
+          <div class="meta">${r.meta || ''}</div>
+        </div>
+        <div class="badge">${r.badge || ''}</div>
+      `;
+      div.addEventListener('click', () => { window.location.href = r.url; });
+      itemsBox.appendChild(div);
+    });
+
+    show();
+  }
+
+  // بحث موحّد: صفحات + دروس
+  async function doSearch(){
+    const q = normalize(input.value);
+    if (!q) { render([], ''); return; }
+
+    await loadLessonsOnce();
+
+    const results = [];
+
+    // صفحات الموقع (من الفهرس)
+    siteIndex.forEach(p => {
+      const hay = normalize(p.title + ' ' + (p.keywords||[]).join(' '));
+      if (hay.includes(q)) {
+        results.push({
+          title: p.title,
+          url: p.url,
+          meta: 'صفحة في الموقع',
+          badge: 'صفحة'
+        });
+      }
+    });
+
+    // دروس عربية
+    (arabicLessons || []).forEach(l => {
+      const hay = normalize(l.name + ' ' + (l.level||''));
+      if (hay.includes(q)) {
+        results.push({
+          title: l.name,
+          url: 'lessonArabic.html?id=' + encodeURIComponent(l.id),
+          meta: `درس عربي — المستوى: ${l.level || '-'}`,
+          badge: 'عربي'
+        });
+      }
+    });
+
+    // دروس إنجليزية
+    (englishLessons || []).forEach(l => {
+      const hay = normalize(l.name + ' ' + (l.level||''));
+      if (hay.includes(q)) {
+        results.push({
+          title: l.name,
+          url: 'lessonEnglish.html?id=' + encodeURIComponent(l.id),
+          meta: `English lesson — level: ${l.level || '-'}`,
+          badge: 'EN'
+        });
+      }
+    });
+
+    // ترتيب بسيط: الصفحات أولاً ثم الدروس
+    results.sort((a,b) => (a.badge === 'صفحة' ? -1 : 0) - (b.badge === 'صفحة' ? -1 : 0));
+
+    render(results, q);
+  }
+
+  // أحداث
+  let t = null;
+  input.addEventListener('input', () => {
+    clearTimeout(t);
+    t = setTimeout(doSearch, 120);
+  });
+
+  input.addEventListener('focus', () => {
+    if (input.value.trim()) doSearch();
+  });
+
+  btn.addEventListener('click', doSearch);
+
+  window.addEventListener('scroll', () => { if (dd.style.display === 'block') positionDropdown(); });
+  window.addEventListener('resize', () => { if (dd.style.display === 'block') positionDropdown(); });
+
+  // إغلاق عند الضغط خارجها
+  document.addEventListener('click', (e) => {
+    if (e.target === input || e.target.closest('.search-dropdown') || e.target === btn || e.target.closest('#searchBtn')) return;
+    hide();
+  });
+})();
+</script>
+
+    <script src="JS/index.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const btn = document.getElementById('startLearningBtn');
+  if (!btn) return;
+
+  btn.addEventListener('click', async (e) => {
+    e.preventDefault();
+
+    try {
+      const res = await fetch('/tota-educational-website-main/backend/student_auth/check.php', {
+        cache: 'no-store',
+        credentials: 'include'   // ✅ مهم جدًا لإرسال كوكيز الجلسة
+      });
+
+      const data = await res.json();
+
+      if (data.logged_in) {
+        window.location.href = '/tota-educational-website-main/lessonArabic.html';
+      } else {
+        window.location.href = '/tota-educational-website-main/loginPage.html';
+      }
+    } catch (err) {
+      console.error(err);
+      window.location.href = '/tota-educational-website-main/loginPage.html';
+    }
+  });
+});
+</script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('a.lessonStart').forEach(a => {
+    a.addEventListener('click', async (e) => {
+      e.preventDefault();
+
+      const targetUrl = a.getAttribute('href');
+
+      try {
+        const res = await fetch('/tota-educational-website-main/backend/student_auth/check.php', {
+          cache: 'no-store',
+          credentials: 'include'
+        });
+
+        const data = await res.json();
+
+        if (data.logged_in) {
+          window.location.href = targetUrl;
+        } else {
+          window.location.href = '/tota-educational-website-main/loginPage.html';
+        }
+      } catch (err) {
+        console.error(err);
+        window.location.href = '/tota-educational-website-main/loginPage.html';
+      }
+    });
+  });
+});
+</script>
+<script>
+document.addEventListener('DOMContentLoaded', async () => {
+  const signBtn = document.getElementById('sign');
+  if (!signBtn) return;
+
+  try {
+    const res = await fetch('/tota-educational-website-main/backend/student_auth/check.php', {
+      cache: 'no-store',
+      credentials: 'include'
+    });
+    const data = await res.json();
+
+    if (data.logged_in) {
+      // 🔄 تحويل الزر إلى تسجيل خروج
+      signBtn.textContent = 'تسجيل خروج';
+      signBtn.href = '#';
+
+      signBtn.addEventListener('click', async (e) => {
+        e.preventDefault();
+
+        await fetch('/tota-educational-website-main/backend/student_auth/logout.php', {
+          method: 'POST',
+          credentials: 'include'
+        });
+
+        // إعادة تحميل الصفحة بعد الخروج
+        window.location.href = '/tota-educational-website-main/index.html';
+      });
+    } else {
+      // غير مسجل → يبقى سجل الآن
+      signBtn.textContent = 'سجل الآن';
+      signBtn.href = '/tota-educational-website-main/loginPage.html';
+    }
+  } catch (err) {
+    console.error(err);
+  }
+});
+</script>
+
+
+
+</body>
+
+</html>

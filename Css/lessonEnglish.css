@@ -1,0 +1,309 @@
+*{
+    box-sizing: border-box;
+}
+@font-face{
+    font-family: 'Cairo-reg';
+    src: url(../Fonts/Cairo-SemiBold.ttf);
+}
+body{
+    margin: 0;
+    direction: rtl;
+    text-align: right;
+    font-family: 'Cairo-reg';
+    
+}
+ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+a{
+    text-decoration: none;
+}
+.container{
+    width: 90%;
+    margin: 0 auto;
+}
+/*start header style */
+header{
+    display: flex;
+    background-color: #9C29B2;
+    align-items: center;
+    padding: 0 50px;
+    justify-content: space-between;
+    position: relative;
+}
+header .logo{
+    align-items: center;
+
+}
+header .logo img{
+    margin-bottom: 0;
+}
+header .logo p{
+    color: #FDF5D8;
+    margin-right: 50px;
+    font-weight: bold;
+    margin-top: -15px;
+    
+}
+header nav .search-box {
+    width: 935px;
+    height: 46px;
+    background: white;
+    display: flex;
+    align-items: center;
+    border-radius: 5px;
+    overflow: hidden;
+    margin-left: 150px;
+    margin-bottom: 22px;
+
+}
+header nav .search-box input {
+    border: none;
+    outline: none;
+    padding: 0 15px;
+    font-size: 15px;
+    direction: rtl; 
+    color: 737373;
+}
+
+header nav .search-box button {
+    width: 50px;
+    height: 100%;
+    background: #FFC909; 
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 20px;
+}
+
+header nav .search-box button i {
+    color: #710A85;
+    font-size: 18px;
+}
+header nav ul{
+    display: flex;
+    color: #fff;
+    justify-content: space-between;
+    margin-right: 30px;
+}
+header nav ul li a{
+   color: #fff;
+   transition: all 0.3s ease;
+   font-size: 15px;
+}
+header nav ul li a:hover{
+   color: #fff;
+   color: #FFC909;
+}
+header nav ul #sign{
+    background: #FFC909;
+    color: #710A85;
+    padding: 5px 15px;
+    border-radius: 7px;
+    font-size: 14px;
+}
+header nav ul li i{
+    cursor: pointer;
+}
+header nav ul #sign:hover{
+    background:rgba(255, 201, 9, 0.8) ;
+}
+header > img{
+    left: 0;
+    top:140px;
+    max-width: 100%;
+    position: absolute;
+}
+/*end header style */
+
+
+
+/*start main style */
+main{
+    
+    padding-bottom: 80px;
+}
+.hero{
+    padding-top: 150px;
+    background: #710A85;
+    text-align: center;
+    padding-bottom: 40px;
+}
+.hero .content{
+    margin-bottom: 50px;
+}
+.hero .content i{
+    font-size: 10px;
+    padding-top: 10px;
+    padding-right: 10px;
+}
+.hero .content h2{
+    color: #fff;
+    font-weight: bold;
+    font-size: 50px;
+    margin: 0;
+    margin-bottom: 30px;
+}
+.hero .content .sections{
+    display: flex;
+    justify-content: space-around;
+}
+.hero .content p{
+    color: #fff;
+    display: inline-flex;
+    font-size: 22px;
+    /* font-weight: bold; */
+    cursor: pointer;
+}
+main  .container .cards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+main  .container .card{
+    width: 28%;
+    border: 3px solid #FFC909;
+    background: #710A85;
+    padding: 7px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+main .container .card .text-a{
+    text-align: right;
+    padding: 2px;
+}
+main .container .card .a{
+    text-align: right;
+}
+main .container .card p{
+    color: #fff;
+}
+main .container .card img{
+    width: 100%;
+    border-radius: 7px;
+    cursor: pointer;
+}
+main .container .card .info{
+    display: flex;
+    justify-content: space-between;
+    padding:0 10px 0;
+}
+
+main .container .card .info .clas{
+    color: #FFC909;
+}
+main .container .card a{
+    padding: 10px 20px ;
+    background-color: #FEC808;
+    color: #710A85;
+    display: inline-block;
+    width: 100%;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+main .container .card a:hover{
+    background-color: rgba(254, 200, 8,0.8); 
+}
+main .lesson{
+    margin-top: 150px;
+    margin-bottom: 150px;
+}
+main .lesson h2{
+    text-align: center;
+    font-size: 48px;
+}
+main .lesson p{
+    font-size: 24px;
+}
+main .lesson .info{
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+main .lesson .info p{
+font-size: 20px;
+}
+main .lesson a{
+    background: #9C29B2;
+    color: #fff;
+    border-radius: 7px;
+    padding: 10px 90px;
+    font-weight: bold;
+    font-size: 20px;
+}
+main .lesson .qus{
+    font-size: 20px;
+    margin-bottom: 30px; 
+}
+main .activity h2{
+    text-align: center;
+    font-size: 48px ;
+    margin-top: 150px;
+}
+/*end main style */
+
+
+/*start footer style */
+footer{
+    background: #171717;
+    color: #fff; 
+    padding-bottom: 10px;
+}
+footer a{
+    color: #fff;
+}
+footer img{
+    margin-right: 0;
+}
+footer .container .content{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #737373;
+    padding-bottom: 20px;
+    margin-right: 20px;
+    margin-top: 0;
+}
+footer .container .content div{
+    width: 30%;
+}
+
+footer div p{
+    color: #737373;
+    font-size: 15px;
+}
+footer p{
+    margin: 0;
+    color: #737373;
+}
+footer div ul li{
+    margin-bottom: 5px;
+}
+footer div ul li a{
+    color: #737373;
+    font-size: 15px;
+}
+footer div #foteer-sign{
+    background: #F39C12;
+    padding: 5px 120px;
+    display: inline-block;
+    margin-top: 10px;
+}
+footer hr{
+    color: #737373;
+}
+footer .container > p{
+    margin: 0;
+    color: #737373;
+    text-align: center;
+    font-size: 14px;
+}
+footer .container h4{
+    margin-bottom: 5px;
+}
+/*end footer style */
+

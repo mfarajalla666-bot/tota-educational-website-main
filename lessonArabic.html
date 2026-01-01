@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة توتة التعليمية</title>
+    <link rel="stylesheet" href="Css/all.min.css">
+    <link rel="stylesheet" href="Css/lessonArabic.css">
+    <link rel="icon" href="Images/شعار توتة.png">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="Images/شعار توتة.png" alt="">
+            <p>توتة</p>
+        </div>
+        <nav>
+            <div class="search-box">
+                <button>
+                    <i class="fas fa-search"></i>
+                </button>
+                <input type="text" placeholder="عن شو بتدور؟">
+            </div>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="#">الدروس</a><i class="fa-solid fa-caret-down"></i></li>
+                <li><a href="activity.html">الألعاب</a></li>
+                <li><a href="dashboard.html">زاوية الموجه</a></li>
+                <li><a href="shatBoot.html">زاوية الأمان</a></li>
+                <li><a href="7adouta.html">حدوتة</a></li>
+                <li><a href="#">تواصل معنا</a></li>
+<a href="/tota-educational-website-main/loginPage.html" id="sign">سجل الآن</a>
+            </ul>
+        </nav>
+        <img src="Images/Group 1.png" alt="">
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="container">
+                <div class="content">
+                    <h2>دروس اللغة العربية</h2>
+                    <div class="sections">
+                        <p>الدروس<i class="fa-solid fa-caret-down"></i></p>
+                        <p>المدة<i class="fa-solid fa-caret-down"></i></p>
+                        <p>الموضوع<i class="fa-solid fa-caret-down"></i></p>
+                    </div>
+                </div>
+
+                <!-- ✅ قائمة الدروس (تظهر فقط بدون ?id=) -->
+                <div class="cards" id="lessonsCards"></div>
+
+            </div>
+        </section>
+
+        <!-- ✅ صفحة عرض الدرس (تظهر فقط مع ?id=) -->
+        <section class="lesson" id="lessonView">
+            <div class="container">
+                <h2 id="lessonTitle">حرف اللام</h2>
+                <p id="lessonDescription">
+                    مرحباً يا صديقي.. هذا الدرس عن حرف اللام <br>
+                    هل أنت مستعد؟
+                </p>
+
+                <iframe id="lessonVideo" width="100%" height="400" frameborder="0" allowfullscreen></iframe>
+
+                <div class="info">
+                    <p>المستوى: الأول</p>
+                    <p>مدة الدرس: 5 دقائق</p>
+                    <p>الموضوع: تأسيس الأحرف</p>
+                </div>
+
+                <p class="qus">هل فهمت الدرس؟</p>
+<a href="activity.html" id="goToActivityBtn">اذهب للنشاط</a>
+            </div>
+        </section>
+
+        <section class="activity" id="activityView">
+            <div class="container">
+                <div class="container">
+                    <hr>
+                    <h2>حرف اللام</h2>
+                    <img src="Images/LActivity.png" alt="">
+                    <a href="">انهيت الدرس!</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <img src="Images/شعار توتة.png" alt="">
+            <div class="content">
+                <div>
+                    <h4>توتة توتة</h4>
+                    <p>
+                        توتة موقع تعليمي للأطفال يجمع بين المتعة، اللعب،
+                        واستخدام البديهة النفسية مع محتوى داعم للعائلة
+                        والمعلمين.
+                    </p>
+                </div>
+                <div>
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="lessonArabic.html">الدروس حسب المستويات</a></li>
+                        <li><a href="7adouta.html">القصص</a></li>
+                        <li><a href="activity.html">الألعاب</a></li>
+                        <li><a href="parent.html">الأهالي</a></li>
+                        <li><a href="#about-us">من نحن</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>سجل الآن!</h4>
+                    <p>تابعوا جديدنا من قصص، دروس، وأركان تعليمية!</p>
+                    <a href="loginPage.html" id="foteer-sign">تسجيل</a>
+                </div>
+            </div>
+            <p>يقدم هذا الموقع ضمن مشروع تخرج بكالوريوس نظم المعلومات الحاسوبية</p>
+        </div>
+    </footer>
+
+<script>
+  const DEFAULT_ARABIC_YT = "https://youtu.be/Apu6sear1tQ";
+
+  const params = new URLSearchParams(window.location.search);
+  const lessonId = params.get("id");
+
+  const cards = document.getElementById("lessonsCards");
+  const lessonView = document.getElementById("lessonView");
+  const activityView = document.getElementById("activityView");
+
+  function extractYouTubeId(url) {
+    try {
+      if (url.includes("youtu.be/")) return url.split("youtu.be/")[1].split("?")[0];
+      const u = new URL(url);
+      return u.searchParams.get("v");
+    } catch {
+      return null;
+    }
+  }
+
+  function setLessonVideo(url, lesson) {
+    const iframe = document.getElementById("lessonVideo");
+    if (!iframe) return;
+
+    const hasLink = url && String(url).trim();
+    const finalUrl = hasLink ? String(url).trim() : DEFAULT_ARABIC_YT;
+
+    // إذا كان هناك فيديو مرفوع محلي ولم يوجد رابط
+    if (lesson && lesson.video_path && !hasLink) {
+      iframe.outerHTML = `
+        <video controls width="100%" height="400">
+          <source src="/tota-educational-website-main/backend/${lesson.video_path}">
+        </video>
+      `;
+      return;
+    }
+
+    const vid = extractYouTubeId(finalUrl);
+    if (vid) {
+      iframe.src = "https://www.youtube.com/embed/" + vid;
+    } else {
+      iframe.outerHTML = `<a href="${finalUrl}" target="_blank" rel="noopener">فتح الفيديو</a>`;
+    }
+  }
+
+  // ✅ وضع عرض درس
+  if (lessonId) {
+    if (cards) cards.style.display = "none";
+    if (lessonView) lessonView.style.display = "";
+    if (activityView) activityView.style.display = "";
+
+    // ✅ ربط زر النشاط (مضمون)
+    const activityBtn = document.getElementById("goToActivity");
+    if (activityBtn) {
+      activityBtn.href = "activity.html?lesson=" + encodeURIComponent(lessonId) + "&lang=ar";
+    }
+
+    fetch("/tota-educational-website-main/backend/public/arabic_lesson.php?id=" + encodeURIComponent(lessonId))
+      .then((r) => r.json())
+      .then((lesson) => {
+        // عنوان من القاعدة
+        const titleEl = document.getElementById("lessonTitle");
+        if (titleEl) titleEl.textContent = lesson.name || "درس";
+
+        // وصف (اختياري)
+        const descEl = document.getElementById("lessonDescription");
+        if (descEl) {
+          descEl.innerHTML =
+            lesson.description && String(lesson.description).trim()
+              ? lesson.description
+              : "مرحباً يا صديقي.. هل أنت مستعد؟";
+        }
+
+        // المستوى (أول p داخل info)
+        const infoPs = document.querySelectorAll("#lessonView .info p");
+        if (infoPs.length > 0) infoPs[0].textContent = "المستوى: " + (lesson.level || "-");
+
+        // فيديو
+        setLessonVideo(lesson.link, lesson);
+      })
+      .catch((e) => console.error("Arabic lesson load error:", e));
+
+  } else {
+    // ✅ وضع القائمة
+    if (lessonView) lessonView.style.display = "none";
+    if (activityView) activityView.style.display = "none";
+
+    fetch("/tota-educational-website-main/backend/public/arabic_lessons.php")
+      .then((r) => r.json())
+      .then((data) => {
+        if (!cards) return;
+        cards.innerHTML = "";
+
+        data.forEach((lesson) => {
+          cards.innerHTML += `
+            <div class="card">
+              <img src="Images/lesson2.jpg" alt="">
+              <div class="text-a">
+                <p>درس: ${lesson.name}</p>
+                <p>تحدي ممتع لتعلم اللغة العربية.</p>
+              </div>
+              <div class="info">
+                <div class="classification">
+                  <p class="clas">المستوى:</p>
+                  <p>${lesson.level}</p>
+                </div>
+                <div class="classification">
+                  <p class="clas">العمر:</p>
+                  <p>-</p>
+                </div>
+                <div class="classification">
+                  <p class="clas">المدة:</p>
+                  <p>-</p>
+                </div>
+              </div>
+              <a href="lessonArabic.html?id=${lesson.id}">ابدأ الدرس</a>
+            </div>
+          `;
+        });
+      })
+      .catch((e) => console.error("Arabic lessons list error:", e));
+  }
+</script>
+<script>
+(function(){
+  const btn = document.getElementById('goToActivityBtn');
+  if (!btn) return;
+
+  const params = new URLSearchParams(location.search);
+  const lessonId = params.get('id');
+  if (!lessonId) return;
+
+  btn.addEventListener('click', async (e) => {
+    e.preventDefault();
+
+    try {
+      const res = await fetch('/tota-educational-website-main/backend/progress/lesson_complete.php', {
+        method: 'POST',
+        credentials: 'include',
+        headers: {'Content-Type':'application/x-www-form-urlencoded'},
+        body: `lesson_type=arabic&lesson_id=${encodeURIComponent(lessonId)}`
+      });
+
+      const text = (await res.text()).trim();
+
+      if (text === 'SUCCESS') {
+        // بدون أي نافذة
+        window.location.href = btn.getAttribute('href');
+      } else if (text === 'NOT_LOGGED_IN') {
+        window.location.href = '/tota-educational-website-main/loginPage.html';
+      } else {
+        console.error('lesson_complete error:', text);
+      }
+    } catch (err) {
+      console.error(err);
+      window.location.href = btn.getAttribute('href');
+    }
+  });
+})();
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<script>
+fetch('/tota-educational-website-main/backend/student_auth/check.php')
+  .then(r => r.text())
+  .then(t => { if(t.trim()==='NOT_LOGGED_IN') location.href='/tota-educational-website-main/loginPage.html'; });
+</script>
+
+<head>
+    <meta charset="UTF-8">
+    <title>منصة توتة التعليمية</title>
+    <link rel="stylesheet" href="Css/all.min.css">
+    <link rel="icon" href="Images/شعار توتة.png">
+    <link rel="stylesheet" href="Css/dashboard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+<h1>مرحبًا يا <span id="studentName">توتة</span> 🌸</h1>
+<a class="go-site" href="/tota-educational-website-main/index.html">
+  ⬅️ العودة للموقع لمتابعة الدروس
+</a>
+
+        <!-- التقدم الكلي -->
+        <div class="card progress-card">
+            <h2>التقدّم الكلي</h2>
+            <div class="progress-bar">
+                <div class="progress-fill" id="totalProgress"></div>
+            </div>
+            <p id="totalText">0%</p>
+        </div>
+
+        <!-- تقدم المواد -->
+        <div class="subjects">
+
+            <div class="card">
+                <h3>📘 اللغة العربية</h3>
+                <div class="progress-bar small">
+                    <div class="progress-fill arabic" id="arabicProgress"></div>
+                </div>
+                <p id="arabicText">0%</p>
+            </div>
+
+            <div class="card">
+                <h3>📕 اللغة الإنجليزية</h3>
+                <div class="progress-bar small">
+                    <div class="progress-fill english" id="englishProgress"></div>
+                </div>
+                <p id="englishText">0%</p>
+            </div>
+
+        </div>
+
+        <!-- إحصائيات -->
+        <div class="stats">
+            <div class="card">
+                <h3>📚 دروس عربية مكتملة</h3>
+                <p id="arabicLessons"></p>
+            </div>
+
+            <div class="card">
+                <h3>📖 دروس إنجليزية مكتملة</h3>
+                <p id="englishLessons"></p>
+            </div>
+
+            <div class="card">
+                <h3>⭐ النجوم</h3>
+                <p>18</p>
+            </div>
+        </div>
+
+        <!-- رسالة -->
+        <div class="card message">
+            🌟 استمرّي يا توتة! التقدّم رائع جدًا 💜
+        </div>
+
+    </div>
+
+    <script src="js/dashboard.js"></script>
+</body>
+
+</html>

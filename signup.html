@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>منصة توتة التعليمية</title>
+  <link rel="stylesheet" href="Css/all.min.css">
+  <link rel="stylesheet" href="Css/signup.css">
+  <link rel="icon" href="Images/شعار توتة.png">
+</head>
+
+<body>
+<main>
+
+  <section class="page">
+    <a href="index.html" class="back">عودة للموقع »</a>
+
+    <div class="login-card">
+      <div class="image-box">
+        <img src="Images/Gemini_Generated_Image_lfb0c3lfb0c3lfb0 1.png" alt="Login Image">
+      </div>
+
+      <div class="form-box">
+<form id="signupForm" method="post" action="#">
+          <label>اسم الطالب: </label>
+          <input type="text" name="full_name" placeholder="" required>
+
+          <label>العمر: </label>
+          <input type="text" name="age" placeholder="">
+
+          <label>الايميل: </label>
+          <input type="email" name="email" placeholder="">
+
+          <label>اسم المستخدم:</label>
+          <input type="text" name="username" placeholder="" required>
+
+          <label>كلمة المرور:</label>
+          <input type="password" name="password" placeholder="" required>
+
+          <div class="remember">
+            <input type="checkbox" id="remember">
+            <label for="remember">تذكرني</label>
+          </div>
+
+          <button type="submit">تسجيل</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+<script>
+(function(){
+  const form = document.getElementById('signupForm');
+  if(!form){ alert("signupForm غير موجود"); return; }
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    const fd = new FormData(form);
+    console.log("SENDING:", Object.fromEntries(fd.entries()));
+
+    const res = await fetch('/tota-educational-website-main/backend/student_auth/register.php', {
+      method:'POST',
+      body: fd
+    });
+
+    const text = (await res.text()).trim();
+    console.log("REGISTER RESPONSE:", text);
+
+    if(text === "SUCCESS"){
+      window.location.href = "/tota-educational-website-main/index.html";
+    } else {
+      alert("فشل التسجيل: " + text);
+    }
+  });
+})();
+</script>
+
+<script>
+(function(){
+  const form = document.getElementById('signupForm');
+  if (!form) return alert("signupForm غير موجود");
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    const fd = new FormData(form);
+
+    // للتأكد أن البيانات تُرسل
+    console.log("SENDING:", Object.fromEntries(fd.entries()));
+
+    try{
+      const res = await fetch('/tota-educational-website-main/backend/student_auth/register.php', {
+        method: 'POST',
+        body: fd
+      });
+      const text = (await res.text()).trim();
+      console.log("REGISTER RESPONSE:", text);
+
+      if (text === 'SUCCESS') {
+        window.location.href = '/tota-educational-website-main/dashboard.html';
+        return;
+      }
+
+      alert("فشل التسجيل: " + text);
+    } catch(err){
+      console.error(err);
+      alert("تعذر الاتصال بالسيرفر");
+    }
+  });
+})();
+</script>
+
+</body>
+</html>

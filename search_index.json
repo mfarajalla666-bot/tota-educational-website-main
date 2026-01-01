@@ -1,0 +1,10 @@
+[
+  { "title": "الرئيسية", "url": "index.html", "keywords": ["الرئيسية","توتة","منصة","تعليم"] },
+  { "title": "الألعاب", "url": "activity.html", "keywords": ["ألعاب","نشاط","تحدي","تسلية"] },
+  { "title": "زاوية الموجه", "url": "parent.html", "keywords": ["أهالي","موجه","إرشاد","نصائح"] },
+  { "title": "زاوية الأمان", "url": "shatBoot.html", "keywords": ["أمان","سلامة","إرشاد","حماية"] },
+  { "title": "حدوتة", "url": "7adouta.html", "keywords": ["قصة","حدوتة","قصص","قراءة"] },
+  { "title": "دروس اللغة العربية", "url": "lessonArabic.html", "keywords": ["عربي","لغة عربية","دروس","حروف"] },
+  { "title": "دروس اللغة الإنجليزية", "url": "lessonEnglish.html", "keywords": ["إنجليزي","English","دروس","حروف"] },
+  { "title": "تسجيل الدخول", "url": "loginPage.html", "keywords": ["دخول","تسجيل","admin","لوحة التحكم"] }
+]

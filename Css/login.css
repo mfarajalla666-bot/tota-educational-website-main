@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Cairo', sans-serif;
+}
+@font-face{
+    font-family: 'Cairo-reg';
+    src: url(../Fonts/Cairo-SemiBold.ttf);
+}
+
+body {
+  background: #D2D2D2;
+  font-family: 'Cairo-reg';
+  
+}
+
+.page {
+  min-height: 100vh;
+  background-color: #5B0F6F;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+.back {
+  position: absolute;
+  top: 12%;
+  right: 17%;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+
+.login-card {
+    position: relative;
+  width: 960px;
+  height: 460px;
+  background: #ffffff;
+  border-radius: 28px;
+  display: flex;
+  overflow: hidden;
+}
+
+
+.image-box {
+  width: 48%;
+  background: linear-gradient(
+    180deg,
+    #7E3FA1 0%,
+    #F4B73E 100%
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.image-box{
+    border-radius: 30px;
+    overflow: hidden;
+}
+.image-box img {
+  width: 78%;
+  object-fit: contain;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+
+
+.form-box {
+  
+  width: 52%;
+  padding: 60px 56px;
+  display: flex;
+  align-items: center;
+  direction: rtl;
+}
+
+.form-box form {
+  width: 100%;
+}
+.form-box form > label{
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+.form-box label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #333333;
+}
+
+/* الحقول */
+.form-box input[type="text"],
+.form-box input[type="password"] {
+  width: 100%;
+  height: 42px;
+  background-color: #E3E3E3;
+  border: none;
+  border-radius: 24px;
+  padding: 0 18px;
+  margin-bottom: 25px;
+  font-size: 14px;
+  outline: transparent;
+}
+
+/* تذكرني */
+.remember {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+  font-size: 13px;
+  color: #555555;
+  cursor: pointer;
+}
+.remember label{
+    margin-top: 5px;
+    margin-right: 5px;
+}
+/* زر الدخول */
+button {
+  width: 100%;
+  height: 42px;
+  background-color: #6A0DAD;
+  color: white;
+  border: none;
+  border-radius: 24px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  display: block;
+  align-content: center;
+  margin: 0 auto;
+  justify-content: center;
+  align-items: center;
+}
+
+button:hover {
+  background-color: #560B8E;
+  
+}
+
+
+.signup {
+  margin-top: 22px;
+  font-size: 16px;
+  color: #000;
+  text-align: center;
+  display: block;
+  cursor: pointer;
+  text-decoration: none;
+  justify-content: center;
+}

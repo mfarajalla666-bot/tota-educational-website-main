@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>منصة توتة التعليمية</title>
+  <link rel="stylesheet" href="Css/all.min.css">
+  <link rel="stylesheet" href="Css/login.css">
+  <link rel="icon" href="Images/شعار توتة.png">
+</head>
+<body>
+<main>
+
+  <section class="page">
+    <a href="index.html" class="back">عودة للموقع »</a>
+
+    <div class="login-card">
+      <div class="image-box">
+        <img src="Images/Gemini_Generated_Image_lfb0c3lfb0c3lfb0 1.png" alt="Login Image">
+      </div>
+
+      <div class="form-box">
+        <!-- ✅ action="#" مهم جداً لمنع الذهاب للصفحة الرئيسية -->
+        <form id="loginForm" method="post" action="#" autocomplete="off">
+          <label>اسم المستخدم: </label>
+          <input type="text" name="username" placeholder="" required>
+
+          <label>كلمة المرور:</label>
+          <input type="password" name="password" placeholder="" required>
+
+          <!-- ✅ اختيار نوع الحساب -->
+          <div class="remember" style="display:flex; gap:12px; align-items:center; margin:10px 0;">
+            <label style="display:flex; gap:6px; align-items:center;">
+              <input type="radio" name="role" value="student" checked>
+              طالب
+            </label>
+            <label style="display:flex; gap:6px; align-items:center;">
+              <input type="radio" name="role" value="admin">
+              مسؤول
+            </label>
+          </div>
+
+          <div class="remember">
+            <input type="checkbox" id="remember">
+            <label for="remember">تذكرني</label>
+          </div>
+
+          <button type="submit">دخول</button>
+          <br>
+          <a class="signup" href="signup.html">ليس لديك حساب ؟</a>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<script>
+(function () {
+  const form = document.getElementById('loginForm');
+  if (!form) return alert("لا يوجد loginForm");
+
+  form.addEventListener('submit', async function (e) {
+    e.preventDefault();
+
+    const fd = new FormData(form);
+    const role = fd.get('role') || 'student';
+
+    let url = '/tota-educational-website-main/backend/student_auth/login.php';
+    let redirectTo = '/tota-educational-website-main/index.html';
+
+    if (role === 'admin') {
+      url = '/tota-educational-website-main/backend/auth/login.php';
+      redirectTo = '/tota-educational-website-main/admin panel/admin.html';
+    }
+
+    try {
+      const res = await fetch(url, { method: 'POST', body: fd });
+      const text = (await res.text()).trim();
+      console.log("LOGIN RESPONSE:", text);
+
+      if (text === 'SUCCESS') {
+        window.location.href = redirectTo;
+      } else {
+        alert("فشل الدخول: " + text);
+      }
+    } catch (err) {
+      console.error(err);
+      alert("تعذر الاتصال بالسيرفر");
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
