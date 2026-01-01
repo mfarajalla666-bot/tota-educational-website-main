@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>سجل حركات المدير</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <h2 class="logo">توتة</h2>
+    <ul>
+      <li><a href="admin.html">📊 لوحة التحكم</a></li>
+      <li><a href="student.html">إدارة الطلاب</a></li>
+      <li><a href="arabicLesson.html">دروس العربية</a></li>
+      <li><a href="englishLesson.html">دروس الإنجليزية</a></li>
+      <li class="active"><a href="logs.html">سجل الحركات</a></li>
+      <li class="logout"><a href="/tota-educational-website-main/backend/auth/logout.php">تسجيل الخروج</a></li>
+    </ul>
+  </aside>
+
+  <main class="content">
+    <h1>سجل حركات المدير</h1>
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>العملية</th>
+          <th>تفاصيل</th>
+          <th>التاريخ</th>
+        </tr>
+      </thead>
+      <tbody id="logsTable"></tbody>
+    </table>
+  </main>
+</div>
+
+<script>
+fetch('/tota-educational-website-main/backend/auth/check_admin.php')
+  .then(r => r.text())
+  .then(t => { if (t.trim() === 'NOT_LOGGED_IN') location.href='/tota-educational-website-main/loginPage.html'; });
+
+fetch('/tota-educational-website-main/backend/logs/list.php')
+  .then(r => r.json())
+  .then(rows => {
+    const tb = document.getElementById('logsTable');
+    tb.innerHTML = '';
+    rows.forEach(r => {
+      tb.innerHTML += `
+        <tr>
+          <td>${r.id}</td>
+          <td>${r.action}</td>
+          <td>${r.details || ''}</td>
+          <td>${r.created_at}</td>
+        </tr>
+      `;
+    });
+  })
+  .catch(console.error);
+</script>
+</body>
+</html>
